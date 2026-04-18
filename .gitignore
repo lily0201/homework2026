@@ -1,0 +1,5 @@
+# Colcon build directories
+build/
+build_auto/
+install/
+log/

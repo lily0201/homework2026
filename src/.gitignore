@@ -1,0 +1,8 @@
+# VSCode 编辑器配置
+.vscode/
+
+# CMake 缓存（直接在包目录下 cmake 时产生）
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile

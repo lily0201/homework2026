@@ -1,0 +1,40 @@
+auto_aim_hw2026:
+  ros__parameters:
+    # 串口
+    serial_port: "/dev/pts/0"
+
+    # 开火模式："aligned" / "always"
+    fire_mode: "aligned"
+
+    # 瞄准参数
+    pixel_to_degree: 0.08
+    turret_x_ratio: 0.5
+    turret_y_ratio: 0.94
+    fire_deadband_px: 12.0
+
+    # 弹道提前量
+    lead_time_base_s: 0.04
+    bullet_speed_pxps: 600.0
+    max_lead_time_s: 0.20
+    lead_velocity_scale: 1.20
+
+    # 平滑与滤波
+    velocity_smooth_alpha: 0.25
+    angle_smooth_alpha: 0.25
+    angle_send_deadband_deg: 1.5
+    max_angle_step_deg: 2.8
+
+    # 搜索
+    detect_gate_px: 200.0
+    search_step_deg: 1.0
+    search_limit_deg: 70.0
+    max_lost_frames: 6
+
+    # 开火
+    fire_burst_count: 5
+    fire_cooldown_ms: 45
+
+    # 卡尔曼滤波
+    kf_process_noise: 0.01
+    kf_measurement_noise: 2.4
+    kf_error_cov: 1.0
